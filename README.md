@@ -13,7 +13,6 @@
 - [Jiménez Olmo, María Teresa](https://github.com/divinegarden) :octocat: `divinegarden`
 - [Jiménez Polonio, Antonio Jesús](https://github.com/TonaJzp) :octocat: `TonaJzp`
 - [Madrid Pérez, Jesús](https://github.com/JesusMadridPerez) :octocat: `JesusMadridPerez`
-- [Martínez Montaño, Manuel](https://github.com/Akalo06) :octocat: `Akalo06`
 - [Mihai, Alexandru Mihai](https://github.com/alexxmihai24) :octocat: `alexxmihai24`
 - [Requena Bujalance, Carlos](https://github.com/Solrak25) :octocat: `Solrak25`
 - [Reyes Pedraza, Alfonso](https://github.com/alfonso964) :octocat: `alfonso964`
